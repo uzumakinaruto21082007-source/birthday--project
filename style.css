@@ -1,0 +1,583 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+
+/* ================= OPENING SCREEN ================= */
+
+#welcomeScreen {
+
+    position: fixed;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff758c,
+            #ff7eb3,
+            #c471ed
+        );
+
+    z-index: 1000;
+}
+
+.gift {
+
+    font-size: 100px;
+
+    animation:
+        giftBounce 1.5s infinite;
+}
+
+#welcomeScreen h1 {
+
+    color: white;
+
+    font-size: 32px;
+
+    margin: 20px 0 10px;
+}
+
+#welcomeScreen p {
+
+    color: white;
+
+    font-size: 17px;
+
+    margin-bottom: 30px;
+}
+
+
+#startBtn {
+
+    border: none;
+
+    padding: 17px 30px;
+
+    border-radius: 40px;
+
+    background: white;
+
+    color: #ff4f81;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0,0,0,0.25);
+
+    transition: 0.3s;
+}
+
+#startBtn:hover {
+
+    transform: scale(1.08);
+}
+
+
+/* ================= BIRTHDAY PAGE ================= */
+
+#birthdayPage {
+
+    width: 100%;
+
+    height: 100vh;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow-y: auto;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ff758c,
+            #ff7eb3,
+            #c471ed,
+            #8ec5fc
+        );
+}
+
+
+/* ================= CONTENT ================= */
+
+.content {
+
+    width: 92%;
+
+    max-width: 600px;
+
+    padding: 30px 10px;
+
+    color: white;
+
+    z-index: 10;
+
+    animation: appear 1.5s ease;
+}
+
+.sparkles {
+
+    font-size: 27px;
+
+    margin-bottom: 5px;
+
+    animation:
+        sparkle 1.5s infinite alternate;
+}
+
+.birthdayTitle {
+
+    font-size: 55px;
+
+    text-shadow:
+        0 5px 15px
+        rgba(0,0,0,0.25);
+
+    margin-bottom: 5px;
+}
+
+.friendName {
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================= SLIDESHOW ================= */
+
+.slideshow {
+
+    position: relative;
+
+    width: 290px;
+
+    height: 290px;
+
+    margin: 20px auto;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    border: 6px solid white;
+
+    background: rgba(255,255,255,0.2);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,0.3);
+}
+
+.slideshow img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    opacity: 1;
+
+    transition:
+        opacity 0.8s ease,
+        transform 1s ease;
+}
+
+.photoText {
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    padding: 12px;
+
+    color: white;
+
+    font-weight: bold;
+
+    background:
+        rgba(0,0,0,0.35);
+
+    backdrop-filter: blur(5px);
+}
+
+
+/* ================= MESSAGE ================= */
+
+.message {
+
+    padding: 22px;
+
+    margin: 20px auto;
+
+    border-radius: 22px;
+
+    background:
+        rgba(255,255,255,0.16);
+
+    backdrop-filter: blur(8px);
+
+    box-shadow:
+        0 8px 25px
+        rgba(0,0,0,0.15);
+}
+
+.message p {
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin: 10px 0;
+}
+
+
+/* ================= CAKE ================= */
+
+.cake {
+
+    margin: 15px auto;
+
+    animation:
+        cakeBounce 2s infinite;
+}
+
+.flame {
+
+    font-size: 30px;
+}
+
+.cakeEmoji {
+
+    font-size: 70px;
+}
+
+
+.wish {
+
+    font-size: 24px;
+
+    margin-top: 10px;
+}
+
+.made {
+
+    font-size: 14px;
+
+    margin-top: 12px;
+}
+
+
+/* ================= BALLOONS ================= */
+
+.balloons span {
+
+    position: absolute;
+
+    font-size: 45px;
+
+    bottom: -80px;
+
+    animation:
+        floatBalloon
+        8s linear infinite;
+
+    z-index: 2;
+}
+
+.balloons span:nth-child(1) {
+
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.balloons span:nth-child(2) {
+
+    left: 18%;
+    animation-delay: 2s;
+}
+
+.balloons span:nth-child(3) {
+
+    left: 35%;
+    animation-delay: 4s;
+}
+
+.balloons span:nth-child(4) {
+
+    right: 5%;
+    animation-delay: 1s;
+}
+
+.balloons span:nth-child(5) {
+
+    right: 20%;
+    animation-delay: 3s;
+}
+
+.balloons span:nth-child(6) {
+
+    right: 35%;
+    animation-delay: 5s;
+}
+
+.balloons span:nth-child(7) {
+
+    left: 50%;
+    animation-delay: 6s;
+}
+
+
+/* ================= MUSIC BUTTON ================= */
+
+#musicBtn {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #ff4f81;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    z-index: 100;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0,0,0,0.25);
+}
+
+
+/* ================= CONFETTI ================= */
+
+.confetti {
+
+    position: fixed;
+
+    width: 10px;
+
+    height: 10px;
+
+    top: -20px;
+
+    z-index: 50;
+
+    animation:
+        confettiFall 4s linear forwards;
+}
+
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes giftBounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.7);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+@keyframes sparkle {
+
+    from {
+
+        transform:
+            scale(1);
+    }
+
+    to {
+
+        transform:
+            scale(1.2);
+    }
+}
+
+
+@keyframes cakeBounce {
+
+    0%, 100% {
+
+        transform:
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            translateY(-8px);
+    }
+}
+
+
+@keyframes floatBalloon {
+
+    0% {
+
+        bottom: -80px;
+
+        opacity: 0;
+    }
+
+    15% {
+
+        opacity: 1;
+    }
+
+    100% {
+
+        bottom: 110%;
+
+        opacity: 0;
+    }
+}
+
+
+@keyframes confettiFall {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    #welcomeScreen h1 {
+
+        font-size: 25px;
+    }
+
+    #welcomeScreen p {
+
+        font-size: 15px;
+    }
+
+    .birthdayTitle {
+
+        font-size: 40px;
+    }
+
+    .friendName {
+
+        font-size: 25px;
+    }
+
+    .slideshow {
+
+        width: 250px;
+
+        height: 250px;
+    }
+
+    .message {
+
+        padding: 16px;
+    }
+
+    .message p {
+
+        font-size: 15px;
+    }
+
+    .cakeEmoji {
+
+        font-size: 60px;
+    }
+
+    .wish {
+
+        font-size: 20px;
+    }
+}
